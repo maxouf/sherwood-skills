@@ -76,7 +76,7 @@ apify actors call "sherwood/image-generator-batch" \
   2>/dev/null
 ```
 
-The `--json` output carries `storage.defaultDatasetId`; pass it as `datasetId` to the upscaler, background remover or video generator.
+The `--json` output carries `storage.defaultDatasetId`; pass it as `datasetId` to the upscaler or background remover.
 
 Option B, MCP: add `https://mcp.apify.com/?tools=sherwood/image-generator-batch` to the agent and call the Actor tool with the same JSON.
 
@@ -129,6 +129,6 @@ Hand back `YYYY-MM-DD_images.csv` with `index`, `variant`, `prompt`, `outputUrl`
 
 ## Related skills
 
-- [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): generate, upscale, cut out and animate in one chain by `datasetId`.
+- [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): generate, upscale and cut out in one chain by `datasetId`.
 - [image-upscaler](../image-upscaler/SKILL.md): enlarge the keepers to print or banner size for less than generating large.
 - [background-removal](../background-removal/SKILL.md) and [image-to-video](../image-to-video/SKILL.md): cut out or animate the generated images.

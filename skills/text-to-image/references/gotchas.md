@@ -18,5 +18,5 @@ Verified against the Actor README and real runs on 2026-11-09.
 
 ## Chaining
 
-- Pass the run's `defaultDatasetId` as `datasetId` to `sherwood/image-upscaler-batch`, `sherwood/background-remover-batch` or `sherwood/video-generator-batch`; the `outputUrl` field is auto-detected.
+- Pass the run's `defaultDatasetId` as `datasetId` to `sherwood/image-upscaler-batch` or `sherwood/background-remover-batch`; the `outputUrl` field is auto-detected.
 - For an always-on content pipeline, schedule this Actor on the prompt source and chain the next Actor from the Integrations tab with `{"datasetId": "{{resource.defaultDatasetId}}"}`.
