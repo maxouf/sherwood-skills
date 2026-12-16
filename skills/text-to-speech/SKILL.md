@@ -134,6 +134,5 @@ Hand back `YYYY-MM-DD_speech.csv` with `index`, `text`, `language`, `tier`, `voi
 
 ## Related skills
 
-- [image-to-video](../image-to-video/SKILL.md): clips to lay the voice-over and subtitles on.
 - [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): visuals for the same content calendar; the Actors chain by `datasetId`.
 - [apify-competitor-watch](../apify-competitor-watch/SKILL.md): transcripts and review digests that often end up as audio summaries.

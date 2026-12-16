@@ -134,4 +134,4 @@ Hand back `YYYY-MM-DD_upscaled.csv` with `index`, `inputUrl`, `outputUrl`, `widt
 ## Related skills
 
 - [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): generate, upscale, cut out and animate in one chain by `datasetId`.
-- [background-removal](../background-removal/SKILL.md), [text-to-image](../text-to-image/SKILL.md), [image-to-video](../image-to-video/SKILL.md): neighbouring steps; video needs inputs of at least 256×256, so upscaling comes first.
+- [background-removal](../background-removal/SKILL.md), [text-to-image](../text-to-image/SKILL.md): neighbouring steps.

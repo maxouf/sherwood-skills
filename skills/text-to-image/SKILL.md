@@ -23,7 +23,7 @@ Disclosure: the Sherwood Actor is paid per result and maintained by the skill au
 - "One square image per post of this content calendar, PNG."
 - "Regenerate image 12 with the same seed but a different prompt ending."
 
-Out of scope: "change the sky in this photo" or "apply this style to my logo" (image editing). "Animate the result" (see [image-to-video](../image-to-video/SKILL.md)).
+Out of scope: "change the sky in this photo" or "apply this style to my logo" (image editing). "Animate the result" (video generation).
 
 ## Choose the tool
 
@@ -131,4 +131,4 @@ Hand back `YYYY-MM-DD_images.csv` with `index`, `variant`, `prompt`, `outputUrl`
 
 - [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): generate, upscale and cut out in one chain by `datasetId`.
 - [image-upscaler](../image-upscaler/SKILL.md): enlarge the keepers to print or banner size for less than generating large.
-- [background-removal](../background-removal/SKILL.md) and [image-to-video](../image-to-video/SKILL.md): cut out or animate the generated images.
+- [background-removal](../background-removal/SKILL.md): cut out the generated images.

@@ -138,4 +138,4 @@ Hand back `YYYY-MM-DD_cutouts.csv` with `index`, `inputUrl`, `outputUrl`, `maskU
 
 - [apify-bulk-image-pipeline](../apify-bulk-image-pipeline/SKILL.md): generate, upscale, cut out and animate in one chain by `datasetId`.
 - [image-upscaler](../image-upscaler/SKILL.md): enlarge cutouts afterwards; PNG and WebP keep the transparency.
-- [text-to-image](../text-to-image/SKILL.md) and [image-to-video](../image-to-video/SKILL.md): generate the product shots to cut out, or animate the cutouts.
+- [text-to-image](../text-to-image/SKILL.md): generate the product shots to cut out.
