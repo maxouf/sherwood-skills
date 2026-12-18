@@ -32,6 +32,9 @@ One skill per task, named like the query you would type. Each compares two to fo
 | [`background-removal`](skills/background-removal/SKILL.md) | Remove the background from one image or thousands and deliver a transparent PNG or WebP cutout per image (optional black-and-white mask), from URLs, Drive/Dropbox links, uploads or another Actor's dataset, with width, height and status per item. | `sherwood/background-remover-batch` |
 | [`text-to-image`](skills/text-to-image/SKILL.md) | Generate images from one text prompt or a whole list (CSV column, content calendar) with FLUX.2 Klein or FLUX Schnell and deliver one image URL per prompt with width, height and seed, up to 4 variations per prompt. | `sherwood/image-generator-batch` |
 | [`text-to-speech`](skills/text-to-speech/SKILL.md) | Turn one text or a list of texts into MP3 or WAV voice-over files in 36 languages (auto-detected per text), with optional SRT or VTT subtitles timed on the audio, and deliver one audio URL per text with duration and character count. | `sherwood/text-to-speech-batch` |
+| [`chat-screenshot-mockup`](skills/chat-screenshot-mockup/SKILL.md) | Draw a conversation as a chat screenshot mockup in the look of WhatsApp, iMessage or SMS, Telegram, Instagram DM, Messenger or Discord, from a list of messages, one image per conversation. | `sherwood/chat-screenshot-generator` |
+| [`social-post-mockup`](skills/social-post-mockup/SKILL.md) | Draw a social media post as an image from text: a tweet, an Instagram, Facebook, LinkedIn or Threads post, or a YouTube or TikTok comment thread, with counters and comments. | `sherwood/social-post-screenshot-generator` |
+| [`meme-generator`](skills/meme-generator/SKILL.md) | Make memes from text: caption about 250 classic templates or your own image, one meme or a whole list, one image URL per meme. | `sherwood/meme-generator` |
 
 ## Pipeline skills
 
